@@ -36,7 +36,7 @@ We never stop learning.<br><a href="/notes/cite/">How to cite my work.</a>
 <ul><p class="date">2024-08</p>
     <li>Thus began the <strong>First Great Tangent</strong> — an 18-month-long deep-dive into measure-theoretic probability.
         <ul>
-            <li style="margin-top: 0.5em;"><a href="/assets/notes/KEB103.pdf">KEB103 Conditional Exkebtations</a> <img src="/assets/images/pdf-logo.png" class="icon"> <p class="date">Latest: 2026-01-20</p></li>
+            <li style="margin-top: 0.5em;"><a href="/assets/notes/KEB103.pdf">KEB103 Conditional Exkebtations</a> <img src="/assets/images/pdf-logo.png" class="icon"> <p class="date">Latest: 2026-10-20</p></li>
         </ul>
     </li>
 </ul>
@@ -63,6 +63,10 @@ We never stop learning.<br><a href="/notes/cite/">How to cite my work.</a>
             <li style="margin-top: 0.5em;"><a href="/assets/notes/KEB102.pdf">KEB102 Introduction to Machine Learning</a> <img src="/assets/images/pdf-logo.png" class="icon"><p class="date">Latest: 2026-03-29</p></li>
         </ul>
     </li>
+</ul>
+
+<ul><p class="date">2026-10</p>
+    <li>Spent the last few months really digging into fundamentals and unifying the spirit of my probability notes.</li>
 </ul>
 
 <!--
